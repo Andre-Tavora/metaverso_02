@@ -4,19 +4,31 @@
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
-UserSettings/
-MemoryCaptures/
+[Mm]emoryCaptures/
 
-.idea/
-.vscode/
+UserSettings/
+
+Assets/AssetStoreTools*
+
 .vs/
+.vscode/
+
 *.csproj
+*.unityproj
 *.sln
+*.suo
+*.tmp
 *.user
 *.userprefs
 *.pidb
 *.booproj
-*.svd
 
 .DS_Store
 Thumbs.db
+
+.idea/
+
+sysinfo.txt
+
+*.apk
+*.aab
